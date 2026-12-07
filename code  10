@@ -1,0 +1,35 @@
+#include <stdio.h>
+
+
+struct employee {
+    char name[40];
+    int id;
+    int monthlysalary;
+    int annualsalary;
+};
+
+int main()
+{
+    
+    struct employee s[5];
+    int i;
+    for(i=0; i<5; i++){
+        
+        scanf("%s", &s[i].name);
+        scanf("%d", &s[i].id);
+        scanf("%d", &s[i].monthlysalary);
+    }
+    
+    for(i=0; i<3; i++){
+        
+        printf("name %s", s[i].name);
+        printf("id %d", s[i].id);
+        printf("monthlysalary %d", s[i].monthlysalary);
+        printf("annualsalary %d", s[i].monthlysalary*12);
+        printf("\n");
+        
+    }
+    
+
+    return 0;
+}
