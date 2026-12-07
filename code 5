@@ -1,0 +1,38 @@
+#include <stdio.h>
+
+struct address{
+    int houseno;
+    char streetno[50];
+    int pincode;
+};
+
+struct student{
+    char name[50];
+    int rollno;
+    int marks;
+    struct address add;
+};
+
+int main()
+{
+    struct student Namitt ;
+    
+    strcpy(parnika.name , "Namitt");
+    Namitt.rollno = 17;
+    Namitt.marks = 670;
+    Namitt.add.houseno = 1100;
+    Namitt.add.pincode = 136027;
+    strcpy(Namitt.add.streetno , "streetno 2);
+    
+    printf("name %s\n", Namitt.name);
+    printf("rollno %d\n", Namitt.rollno);
+    printf("marks %s\n", Namitt.marks);
+    printf("houseno %s\n", Namitt.houseno);
+    printf("pincode %s\n", Namitt.pincode);
+    printf("streetno %s\n", Namitt.streetno);
+    
+    
+    
+
+    return 0;
+}
